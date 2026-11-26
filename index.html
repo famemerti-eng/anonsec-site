@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AnonSec 18+ — независимое сообщество, посвящённое OSINT, цифровым исследованиям и изучению кибербезопасности. Основатель проекта — Merti.">
+  <meta name="keywords" content="AnonSec, AnonSec 18+, Merti, OSINT, cybersecurity, digital research">
+  <meta name="author" content="AnonSec">
+  <meta name="theme-color" content="#08090b">
+  <meta property="og:title" content="AnonSec 18+ — Digital Research Community">
+  <meta property="og:description" content="Каждый след оставляет информационный отпечаток. OSINT, исследования и кибербезопасность.">
+  <meta property="og:type" content="website">
+  <title>AnonSec 18+ — Digital Research Community</title>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"AnonSec 18+",
+    "description":"Независимое OSINT-сообщество и исследовательский проект, основанный 21 июня 2026 года. Основатель — Merti. Сооснователи — Robber и Progga.",
+    "foundingDate":"2026-06-21",
+    "founder":{"@type":"Person","name":"Merti"},
+    "sameAs":["https://t.me/bogmerti"]
+  }
+  </script>
+  <style>
+    :root{--bg:#08090b;--panel:#101216;--panel2:#15181e;--line:#292d35;--text:#f0f1f3;--muted:#969ba5;--accent:#d8dce3;--max:1160px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .noise{position:fixed;inset:0;pointer-events:none;opacity:.045;z-index:5;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
+    .wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(8,9,11,.82);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.08)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:900;letter-spacing:.18em;font-size:19px}.brand span{color:#777e89}
+    .navlinks{display:flex;gap:28px;color:#b3b7bf;font-size:13px}
+    .navlinks a:hover,.textlink:hover{color:white}
+    .nav-cta,.btn{border:1px solid #646b76;padding:10px 16px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;transition:.2s}
+    .nav-cta:hover,.btn:hover{background:#e9ebef;color:#08090b}
+    .hero{min-height:690px;display:flex;align-items:center;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+    .hero:before{content:"";position:absolute;width:680px;height:680px;right:-140px;top:10px;border:1px solid #252a32;border-radius:50%;box-shadow:0 0 0 55px rgba(255,255,255,.012),0 0 0 110px rgba(255,255,255,.01),0 0 130px rgba(190,200,215,.07)}
+    .hero:after{content:"";position:absolute;width:1px;height:100%;right:28%;top:0;background:linear-gradient(transparent,#343943,transparent)}
+    .hero-content{position:relative;z-index:1;max-width:760px;padding:100px 0}
+    .eyebrow{font-size:11px;letter-spacing:.28em;color:#9ca3af;text-transform:uppercase;display:flex;align-items:center;gap:12px}
+    .eyebrow:before{content:"";width:28px;height:1px;background:#aeb4bf}
+    h1{font-size:clamp(64px,11vw,132px);line-height:.88;letter-spacing:-.075em;margin:28px 0 24px;font-weight:900}
+    h1 span{color:#656c77}
+    .hero p{max-width:540px;color:#a9aeb7;font-size:17px;margin:0 0 34px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn.primary{background:#e6e8ec;color:#090a0c;border-color:#e6e8ec;font-weight:800}
+    .meta{display:flex;gap:30px;margin-top:70px;color:#777e89;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+    .meta strong{display:block;color:#d9dce1;font-size:12px;margin-top:5px;letter-spacing:.05em}
+    section{padding:105px 0;border-bottom:1px solid var(--line)}
+    .section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:42px}
+    .kicker{font-size:10px;letter-spacing:.22em;color:#858c97;text-transform:uppercase}
+    h2{font-size:clamp(34px,5vw,58px);line-height:1.02;letter-spacing:-.055em;margin:12px 0 0}
+    .section-head p{max-width:390px;color:var(--muted);margin:0;font-size:14px}
+    .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+    .panel{background:linear-gradient(145deg,#14171c,#0d0f12);border:1px solid var(--line);padding:30px;position:relative;overflow:hidden}
+    .panel:after{content:"";position:absolute;width:170px;height:170px;border:1px solid #252a32;border-radius:50%;right:-95px;bottom:-105px}
+    .panel h3{font-size:21px;margin:0 0 12px;letter-spacing:-.03em}
+    .panel p{color:var(--muted);font-size:14px;margin:0;max-width:650px}
+    .statement{font-size:clamp(23px,3vw,36px);line-height:1.18;letter-spacing:-.04em;color:#e6e8ec}.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:0 28px;margin-top:12px}.facts div{padding:13px 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:4px}.facts span{font-size:10px;color:#858c97;letter-spacing:.12em;text-transform:uppercase}.facts strong{font-size:14px;font-weight:600;color:#e1e4e9}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .card{min-height:225px;padding:26px;background:var(--panel);border:1px solid var(--line);transition:.25s}
+    .card:hover{transform:translateY(-4px);border-color:#68717e}
+    .num{font-size:10px;color:#737b87;letter-spacing:.18em}
+    .card h3{font-size:20px;margin:32px 0 10px}
+    .card p{color:var(--muted);font-size:13px;margin:0}
+    .tag{display:inline-block;margin-top:18px;padding:5px 8px;border:1px solid #343a44;color:#aeb4bf;font-size:9px;letter-spacing:.13em;text-transform:uppercase}
+    .founder{display:grid;grid-template-columns:.75fr 1.25fr;gap:18px}
+    .founder-mark{display:flex;align-items:center;justify-content:center;min-height:300px;background:radial-gradient(circle,#242932 0,#111419 48%,#0c0e11 75%);border:1px solid var(--line)}
+    .monogram{font-size:100px;font-weight:950;letter-spacing:-.12em;color:#e6e8ec;text-shadow:0 0 50px #8992a033}
+    .founder-info{padding:34px;background:var(--panel);border:1px solid var(--line)}
+    .founder-info h3{font-size:34px;letter-spacing:-.05em;margin:8px 0}
+    .role{font-size:11px;color:#9299a4;letter-spacing:.18em;text-transform:uppercase}
+    .founder-info p{color:var(--muted);font-size:14px;max-width:650px}
+    .disclaimer{font-size:11px!important;color:#747b86!important;border-top:1px solid var(--line);padding-top:16px;margin-top:22px}
+    @media(max-width:600px){.facts{grid-template-columns:1fr}}\n    .contact{display:flex;justify-content:space-between;align-items:center;gap:30px;padding:38px;background:linear-gradient(120deg,#171b21,#0e1014);border:1px solid #343a44}
+    .contact h2{font-size:clamp(30px,4vw,48px);margin:0}
+    .contact p{color:var(--muted);font-size:13px;margin:8px 0 0}
+    footer{padding:28px 0;color:#707782;font-size:11px;letter-spacing:.08em}
+    .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .foot strong{color:#d6d9df}
+    @media(max-width:760px){.navlinks{display:none}.hero{min-height:620px}.hero:before{right:-430px}.hero:after{display:none}.meta{gap:18px;flex-wrap:wrap;margin-top:52px}.section-head{display:block}.section-head p{margin-top:18px}.about-grid,.founder{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.contact{display:block}.contact .btn{display:inline-block;margin-top:22px}.founder-mark{min-height:220px}.monogram{font-size:82px}section{padding:76px 0}}
+  </style>
+</head>
+<body>
+<div class="noise"></div>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#top">ANON<span>SEC</span></a>
+      <div class="navlinks">
+        <a href="#about">О проекте</a><a href="#focus">Направления</a><a href="#founder">Основатель</a><a href="#contact">Контакты</a>
+      </div>
+      <a class="nav-cta" href="https://t.me/bogmerti" target="_blank" rel="noopener">Связаться ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div class="hero-content">
+      <div class="eyebrow">Independent digital research community</div>
+      <h1>ANON<span>SEC</span><br>18+</h1>
+      <p>AnonSec 18+ — независимое OSINT-сообщество и исследовательский проект, специализирующийся на анализе открытых источников информации (OSINT), цифровых исследованиях, изучении кибербезопасности и разработке технических инструментов.</p>
+      <div class="actions">
+        <a class="btn primary" href="#about">Исследовать проект</a>
+        <a class="btn" href="https://t.me/bogmerti" target="_blank" rel="noopener">Telegram ↗</a>
+      </div>
+      <div class="meta">
+        <div>Focus<strong>OSINT / Research</strong></div>
+        <div>Approach<strong>Learn · Analyze · Verify</strong></div>
+        <div>Project<strong>Independent</strong></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <div><div class="kicker">01 / About</div><h2>О проекте</h2></div>
+        <p>AnonSec объединяет интерес к открытым источникам, техническим исследованиям и ответственному изучению цифровой среды.</p>
+      </div>
+      <div class="about-grid">
+        <div class="panel">
+          <div class="statement">«Каждый след оставляет информационный отпечаток».</div>
+        </div>
+        <div class="panel">
+          <h3>Наша идея</h3>
+          <p>AnonSec 18+ — независимое OSINT-сообщество и исследовательский проект, специализирующийся на анализе открытых источников информации (OSINT), цифровых исследованиях, изучении кибербезопасности и разработке эффективных технических инструментов. Цель сообщества — объединять единомышленников, развивать цифровую аналитику и технические навыки.</p>
+        </div>
+      </div>
+      <div class="panel" style="margin-top:14px">
+        <h3>Основные сведения</h3>
+        <div class="facts">
+          <div><span>Название</span><strong>AnonSec 18+</strong></div>
+          <div><span>Дата основания</span><strong>21 июня 2026 года</strong></div>
+          <div><span>Основатель и владелец</span><strong>Merti</strong></div>
+          <div><span>Сооснователи и совладельцы</span><strong>Robber и Progga</strong></div>
+          <div><span>Специализация</span><strong>OSINT, цифровые исследования, информационная безопасность</strong></div>
+          <div><span>Формат</span><strong>Исследовательское сообщество</strong></div>
+          <div><span>Основные площадки</span><strong>Telegram и Discord</strong></div>
+        </div>
+      </div>
+      <div class="panel" style="margin-top:14px">
+        <h3>История создания и развития</h3>
+        <p>AnonSec 18+ появилась 21 июня 2026 года по инициативе Merti. С момента основания проект развивался как сообщество, объединяющее людей с интересом к цифровым исследованиям, анализу открытых источников и техническим направлениям информационной безопасности. В дальнейшем к развитию проекта присоединились сооснователи Robber и Progga, получившие статус совладельцев и участвующие в управлении и развитии сообщества.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="focus">
+    <div class="wrap">
+      <div class="section-head">
+        <div><div class="kicker">02 / Focus areas</div><h2>Направления</h2></div>
+        <p>Основные области интереса и работы сообщества.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="num">01 — OPEN SOURCES</div>
+          <h3>OSINT</h3>
+          <p>Поиск, сбор и анализ общедоступной информации с проверкой источников и отделением фактов от предположений.</p>
+          <span class="tag">Open-source intelligence</span>
+        </article>
+        <article class="card">
+          <div class="num">02 — DIGITAL STUDIES</div>
+          <h3>Digital Research</h3>
+          <p>Изучение цифровых следов, публичных материалов, контекста и взаимосвязей на основе доступных данных.</p>
+          <span class="tag">Research & analysis</span>
+        </article>
+        <article class="card">
+          <div class="num">03 — TECHNICAL</div>
+          <h3>Cybersecurity</h3>
+          <p>Изучение принципов кибербезопасности, технических инструментов и безопасных практик в учебных и разрешённых средах.</p>
+          <span class="tag">Learning & security</span>
+        </article>
+        <article class="card">
+          <div class="num">04 — TOOLING</div>
+          <h3>CLI Utilities</h3>
+          <p>Командные утилиты и вспомогательные инструменты для исследовательских и образовательных задач.</p>
+          <span class="tag">Tools</span>
+        </article>
+        <article class="card">
+          <div class="num">05 — DOCUMENTATION</div>
+          <h3>Cases</h3>
+          <p>Разборы исследовательских задач с описанием методики, источников, ограничений и результатов.</p>
+          <span class="tag">Case studies</span>
+        </article>
+        <article class="card">
+          <div class="num">06 — COMMUNITY</div>
+          <h3>Knowledge</h3>
+          <p>Обмен опытом, обсуждение подходов и развитие технических навыков внутри сообщества.</p>
+          <span class="tag">Community</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="founder">
+    <div class="wrap">
+      <div class="section-head">
+        <div><div class="kicker">03 / Founder</div><h2>Основатель</h2></div>
+        <p>Информация о человеке, стоящем за развитием проекта.</p>
+      </div>
+      <div class="founder">
+        <div class="founder-mark"><div class="monogram">M.</div></div>
+        <div class="founder-info">
+          <div class="role">Founder & Owner</div>
+          <h3>Merti</h3>
+          <p>Merti — инициатор создания, основатель и владелец AnonSec 18+. Сооснователи и совладельцы проекта — Robber и Progga. Вместе они участвуют в управлении сообществом и его дальнейшем развитии.</p>
+          <a class="textlink" href="https://t.me/bogmerti" target="_blank" rel="noopener">@bogmerti ↗</a>
+          <p class="disclaimer">Материалы проекта предназначены для образовательных и исследовательских целей. Исследования должны проводиться законно, с уважением к приватности и правам других людей.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <div class="kicker">04 / Contact</div>
+          <h2>Связаться с AnonSec</h2>
+          <p>По вопросам проекта и сотрудничества — через официальный контакт. На этом сайте нет форм для сбора личных данных, счётчиков аналитики или скриптов отслеживания.</p>
+        </div>
+        <a class="btn primary" href="https://t.me/bogmerti" target="_blank" rel="noopener">Telegram @bogmerti ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong>ANONSEC 18+</strong> — Independent Digital Research Community</div>
+    <div>© <span id="year"></span> AnonSec. All rights reserved.</div>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
